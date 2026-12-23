@@ -3,6 +3,7 @@ const os = require("node:os");
 
 const VERSION = process.env.APP_VERSION ?? "dev";
 
+//ㅇㄹㅇㄹㅇㄹㅇㄹㅇㄹㅇㄹ
 function message() {
   return `hello ${VERSION} ${os.hostname()}`;
 }
